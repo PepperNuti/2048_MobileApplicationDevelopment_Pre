@@ -1,0 +1,19 @@
+*.iml
+
+# Gradle/build outputs
+.gradle/
+.kotlin/
+**/build/
+
+# Local machine settings
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+
+# Misc
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
